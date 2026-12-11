@@ -2,8 +2,9 @@
 .git
 .gitignore
 
-# Documentation
+# Documentation. The wheel build reads README.md from pyproject.toml.
 *.md
+!README.md
 
 # Python cache and build artifacts
 __pycache__

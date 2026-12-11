@@ -113,9 +113,11 @@ If you have 2FA enabled on your Forpsi account, provide your TOTP secret:
 
 ## Development
 
-To install in development mode:
+Install the project and its development tools with uv, then run the tests:
+
 ```bash
-pip install -e .
+uv sync
+uv run pytest
 ```
 
 ## Testing

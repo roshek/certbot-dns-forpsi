@@ -9,6 +9,7 @@ description = "Forpsi DNS Authenticator plugin for Certbot"
 readme = "README.md"
 requires-python = ">=3.10"
 license = "Apache-2.0"
+license-files = ["LICENSE.txt"]
 authors = [
     {name = "Ákos Szabados", email = "public.repo.uncover565@passmail.net"}
 ]
@@ -44,9 +45,25 @@ Repository = "https://github.com/roshek/certbot-dns-forpsi"
 [project.entry-points."certbot.plugins"]
 dns-forpsi = "certbot_dns_forpsi.dns_forpsi:Authenticator"
 
+[dependency-groups]
+dev = ["pytest>=8.3"]
+build = [
+    "build==1.6.1",
+    "setuptools==84.2.1",
+    "wheel==0.48.0",
+]
+image = ["pyotp==2.12.5"]
+
+[tool.uv]
+required-version = "==0.13.9"
+default-groups = ["dev"]
+
 [tool.setuptools.packages.find]
-where = ["."]
+where = ["src"]
 include = ["certbot_dns_forpsi*"]
 
 [tool.setuptools.package-data]
 certbot_dns_forpsi = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

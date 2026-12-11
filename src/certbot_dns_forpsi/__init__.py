@@ -6,7 +6,9 @@ It enables automated certificate generation using DNS-01 challenge validation
 through the Forpsi admin interface.
 """
 
-__version__ = "0.1.1"
+from importlib.metadata import version
+
+__version__ = version("certbot-dns-forpsi")
 __author__ = "Ákos Szabados"
 __email__ = "public.repo.uncover565@passmail.net"
 
