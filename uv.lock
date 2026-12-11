@@ -87,9 +87,9 @@ image = [
 
 [package.metadata]
 requires-dist = [
-    { name = "certbot", specifier = ">=5.11.0" },
-    { name = "pyotp", specifier = ">=2.12.5" },
-    { name = "requests", specifier = ">=2.34.2" },
+    { name = "certbot", specifier = ">=4.0.0" },
+    { name = "pyotp", specifier = ">=2.9.0" },
+    { name = "requests", specifier = ">=2.32.0" },
 ]
 
 [package.metadata.requires-dev]

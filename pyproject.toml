@@ -33,9 +33,9 @@ classifiers = [
     "Topic :: Utilities",
 ]
 dependencies = [
-    "certbot>=5.11.0",
-    "requests>=2.34.2",
-    "pyotp>=2.12.5",
+    "certbot>=4.0.0",
+    "requests>=2.32.0",
+    "pyotp>=2.9.0",
 ]
 
 [project.urls]
