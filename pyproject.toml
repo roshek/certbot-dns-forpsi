@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=64", "wheel"]
+requires = ["setuptools>=84.2.1", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,7 +7,7 @@ name = "certbot-dns-forpsi"
 version = "0.1.1"
 description = "Forpsi DNS Authenticator plugin for Certbot"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = "Apache-2.0"
 authors = [
     {name = "Ákos Szabados", email = "public.repo.uncover565@passmail.net"}
@@ -19,11 +19,11 @@ classifiers = [
     "Operating System :: POSIX :: Linux",
     "Programming Language :: Python",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.9",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
     "Topic :: Internet :: WWW/HTTP",
     "Topic :: Security",
     "Topic :: System :: Installation/Setup",
@@ -32,10 +32,9 @@ classifiers = [
     "Topic :: Utilities",
 ]
 dependencies = [
-    "certbot>=4.0.0",
-    "requests>=2.32.0",
-    "pyotp>=2.9.0",
-    "setuptools",
+    "certbot>=5.11.0",
+    "requests>=2.34.2",
+    "pyotp>=2.12.5",
 ]
 
 [project.urls]
