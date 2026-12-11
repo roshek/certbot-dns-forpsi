@@ -13,7 +13,7 @@ FROM certbot/certbot:v5.11.0@sha256:4f127fb6dd85678252f90895a50ff724508d0623f159
 
 LABEL maintainer="public.repo.uncover565@passmail.net"
 LABEL description="Certbot with DNS-Forpsi plugin for automated SSL certificate management"
-LABEL version="0.1.1"
+LABEL version="0.1.2"
 LABEL org.opencontainers.image.source="https://github.com/roshek/certbot-dns-forpsi"
 LABEL org.opencontainers.image.documentation="https://github.com/roshek/certbot-dns-forpsi#README.md"
 LABEL org.opencontainers.image.licenses="Apache-2.0"
